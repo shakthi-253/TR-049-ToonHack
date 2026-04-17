@@ -9,3 +9,11 @@ export const fetchCurrent = (payload) => api.post('/advisory/current', payload)
 export const fetchForecast = (payload) => api.post('/advisory/forecast', payload)
 export const fetchHeatmap = (payload) => api.post('/advisory/heatmap', payload)
 export const askAdvisor = (payload) => api.post('/advisory/query', payload)
+
+
+export const translateAdvisory = async (payload) => {
+  const response = await api.post("/advisory/translate", payload);
+  return response.data;
+};
+
+export default api;
